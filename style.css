@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #ffe0ec, #ffe6ff);
+    text-align: center;
+}
+
+header {
+    padding: 40px;
+    color: #ff4d88;
+}
+
+.poem-container {
+    display: flex;
+    justify-content: center;
+}
+
+.poem-card {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    margin: 20px;
+    width: 80%;
+    max-width: 600px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.poem-card:hover {
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+
+footer {
+    margin-top: 20px;
+    padding: 10px;
+    color: gray;
+}
+footer {
+    margin-top: 20px;
+    padding: 10px;
+    color: gray;
+}
+
+/* 👇 YAHAN SE ADD KARNA HAI */
+
+.heart {
+    position: fixed;
+    bottom: -10px;
+    font-size: 20px;
+    animation: rise 5s linear infinite;
+}
